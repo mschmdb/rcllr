@@ -17,23 +17,23 @@
     "og-image": "node --disable-warning=ExperimentalWarning scripts/og-image.ts"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "5.3.0",
-    "@fontsource/ibm-plex-sans": "5.3.0",
-    "@lucide/svelte": "^1.61.0"
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "@lucide/svelte": "^1.89.0"
   },
   "devDependencies": {
-    "@sveltejs/adapter-static": "4.0.0",
-    "@sveltejs/kit": "3.1.0",
-    "@sveltejs/vite-plugin-svelte": "7.3.1",
-    "@tailwindcss/vite": "4.3.3",
-    "marked": "18.1.1",
-    "playwright": "^1.60.0",
+    "@sveltejs/adapter-static": "4.0.1",
+    "@sveltejs/kit": "3.5.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "@tailwindcss/vite": "4.3.5",
+    "marked": "18.4.1",
+    "playwright": "^1.65.2",
     "rcllr": "workspace:*",
-    "shiki": "4.5.0",
-    "svelte": "5.57.3",
-    "svelte-check": "4.7.7",
-    "tailwindcss": "4.3.3",
+    "shiki": "4.6.1",
+    "svelte": "5.60.2",
+    "svelte-check": "4.7.9",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite": "8.3.5"
+    "vite": "8.4.2"
   }
 }
